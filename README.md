@@ -24,6 +24,7 @@ The relay is powered directly by the 5V rail through a BJT
 The Prototype is shown in the figures : ![First angle](Switch_1.jpg) ![Second angle](Switch_2.jpg) ![Third angle](Switch_3.jpg)
 
 By using an SN7476N JK flipflop IC in asynchronous mode , we can control the base of a transistor that would switch a relay on and off.
+
 ![JK flipflop IC](JK.jpeg)
 
 Momentarily pressing on one remote button, should pull the PRST pin LOW, causing the relay to close 
