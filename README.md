@@ -24,9 +24,10 @@ The relay is powered directly by the 5V rail through a BJT
 The Prototype is shown in the figures : ![First angle](Switch_1.jpg) ![Second angle](Switch_2.jpg) ![Third angle](Switch_3.jpg)
 
 By using an SN7476N JK flipflop IC in asynchronous mode , we can control the base of a transistor that would switch a relay on and off.
-![JK flipflop IC](jK.jpg)
+![JK flipflop IC](JK.jpeg)
 
 Momentarily pressing on one remote button, should pull the PRST pin LOW, causing the relay to close 
+
 Pressing on the other button should pull the CLR pin high causing the relay to open 
 
 It was noticed that touching the PRST or CLR pins bare handed caused the output to switch erratically with no control signal from the remote, the capacitors were added to insure that the PRST/CLR pins stay High even with noise from external sources , such as the electromagnetic interference created by the ignition of the high voltage plasma in the Plasma speaker project (demonstrating both projects on the table caused the switch to turn on and off randomly when the plasma speaker was running)
