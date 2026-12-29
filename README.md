@@ -32,3 +32,5 @@ Momentarily pressing on one remote button, should pull the PRST pin LOW , causin
 Pressing on the other button should pull the CLR pin high causing the relay to open 
 
 It was noticed that touching the PRST or CLR pins bare handed caused the output to switch erratically with no control signal from the remote, the capacitors were added to insure that the PRST/CLR pins stay High even with noise from external sources , such as the electromagnetic interference created by the ignition of the high voltage plasma in the Plasma speaker project (demonstrating both projects on the table caused the switch to turn on and off randomly when the plasma speaker was running)
+
+
